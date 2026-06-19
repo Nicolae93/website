@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Office temp/lock files
+~$*
+
+# R
+.Rapp.history
+*.history
